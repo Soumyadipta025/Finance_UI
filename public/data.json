@@ -1,0 +1,67 @@
+{
+  "user": {
+    "name": "Alexandra Chen",
+    "email": "alexandra.chen@email.com",
+    "avatar": "AC"
+  },
+  "accounts": [
+    { "id": 1, "name": "Personal Account", "number": "6549 7329 9821 2472", "balance": 83172.64 },
+    { "id": 2, "name": "Business Account", "number": "8821 4456 7732 1098", "balance": 156420.89 },
+    { "id": 3, "name": "Savings Account", "number": "3342 8891 2234 5567", "balance": 45890.32 }
+  ],
+  "monthlyData": {
+    "income": 16281.48,
+    "incomeChange": 9.8,
+    "expenses": 6638.72,
+    "expensesChange": -8.6,
+    "dailyExpenses": 682.20,
+    "weeklyExpenses": 2183.26,
+    "monthlyExpenses": 6638.72
+  },
+  "transactions": [
+    { "id": 1, "date": "2025-01-15", "description": "Apple Store Purchase", "category": "Shopping", "type": "expense", "amount": 1299.00, "status": "completed" },
+    { "id": 2, "date": "2025-01-14", "description": "Freelance Payment - Tech Corp", "category": "Income", "type": "income", "amount": 4500.00, "status": "completed" },
+    { "id": 3, "date": "2025-01-13", "description": "Whole Foods Market", "category": "Food & Dining", "type": "expense", "amount": 156.78, "status": "completed" },
+    { "id": 4, "date": "2025-01-12", "description": "Netflix Subscription", "category": "Entertainment", "type": "expense", "amount": 15.99, "status": "completed" },
+    { "id": 5, "date": "2025-01-11", "description": "Shell Gas Station", "category": "Transportation", "type": "expense", "amount": 67.50, "status": "completed" },
+    { "id": 6, "date": "2025-01-10", "description": "Monthly Salary", "category": "Income", "type": "income", "amount": 8500.00, "status": "completed" },
+    { "id": 7, "date": "2025-01-09", "description": "Amazon Prime", "category": "Shopping", "type": "expense", "amount": 139.00, "status": "completed" },
+    { "id": 8, "date": "2025-01-08", "description": "Electric Bill", "category": "Utilities", "type": "expense", "amount": 189.45, "status": "completed" },
+    { "id": 9, "date": "2025-01-07", "description": "Starbucks Coffee", "category": "Food & Dining", "type": "expense", "amount": 12.50, "status": "completed" },
+    { "id": 10, "date": "2025-01-06", "description": "Consulting Project", "category": "Income", "type": "income", "amount": 2200.00, "status": "completed" },
+    { "id": 11, "date": "2025-01-05", "description": "Gym Membership", "category": "Health & Fitness", "type": "expense", "amount": 79.99, "status": "completed" },
+    { "id": 12, "date": "2025-01-04", "description": "Spotify Premium", "category": "Entertainment", "type": "expense", "amount": 9.99, "status": "completed" },
+    { "id": 13, "date": "2025-01-03", "description": "Target Store", "category": "Shopping", "type": "expense", "amount": 234.56, "status": "completed" },
+    { "id": 14, "date": "2025-01-02", "description": "Internet Bill", "category": "Utilities", "type": "expense", "amount": 89.99, "status": "completed" },
+    { "id": 15, "date": "2025-01-01", "description": "New Year Bonus", "category": "Income", "type": "income", "amount": 1500.00, "status": "completed" }
+  ],
+  "categoryBreakdown": [
+    { "category": "Shopping", "amount": 1672.56, "percentage": 25, "color": "#8B5CF6" },
+    { "category": "Food & Dining", "amount": 1334.78, "percentage": 20, "color": "#A78BFA" },
+    { "category": "Entertainment", "amount": 999.89, "percentage": 15, "color": "#C4B5FD" },
+    { "category": "Transportation", "amount": 867.50, "percentage": 13, "color": "#DDD6FE" },
+    { "category": "Utilities", "amount": 668.44, "percentage": 10, "color": "#EDE9FE" },
+    { "category": "Health & Fitness", "amount": 534.99, "percentage": 8, "color": "#F3E8FF" },
+    { "category": "Others", "amount": 560.56, "percentage": 9, "color": "#FAF5FF" }
+  ],
+  "balanceHistory": [
+    { "month": "Jan", "income": 12500, "expenses": 5200, "balance": 45000 },
+    { "month": "Feb", "income": 13200, "expenses": 5800, "balance": 52400 },
+    { "month": "Mar", "income": 11800, "expenses": 6100, "balance": 58100 },
+    { "month": "Apr", "income": 14500, "expenses": 5500, "balance": 67100 },
+    { "month": "May", "income": 13900, "expenses": 6200, "balance": 74800 },
+    { "month": "Jun", "income": 15200, "expenses": 5900, "balance": 84100 },
+    { "month": "Jul", "income": 16281, "expenses": 6638, "balance": 93743 },
+    { "month": "Aug", "income": 14800, "expenses": 6100, "balance": 102443 },
+    { "month": "Sep", "income": 15600, "expenses": 5800, "balance": 112243 },
+    { "month": "Oct", "income": 16100, "expenses": 6400, "balance": 121943 },
+    { "month": "Nov", "income": 15800, "expenses": 6200, "balance": 131543 },
+    { "month": "Dec", "income": 17200, "expenses": 5900, "balance": 142843 }
+  ],
+  "insights": [
+    { "title": "Highest Spending", "value": "Shopping", "change": "+12%", "icon": "shopping" },
+    { "title": "Monthly Trend", "value": "+15.3%", "change": "vs last month", "icon": "trend" },
+    { "title": "Avg. Transaction", "value": "$287.45", "change": "per transaction", "icon": "average" },
+    { "title": "Savings Rate", "value": "58.2%", "change": "of income saved", "icon": "savings" }
+  ]
+}
